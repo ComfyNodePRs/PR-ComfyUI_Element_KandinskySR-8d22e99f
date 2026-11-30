@@ -8,6 +8,17 @@ One-step x2 and x4 image super-resolution for ComfyUI, powered by [Kandinsky Ima
 
 <img width="1729" height="966" alt="image" src="https://github.com/user-attachments/assets/d541099c-a030-4967-834e-18dd90f90162" />
 
+
+> [!IMPORTANT]  
+> **Why build a new repository instead of using the official ComfyUI extension?**  
+> While the [official Kandinsky ComfyUI node](https://github.com/kandinskylab/kandinsky-image-sr/tree/main/comfyui) exists, it requires installing the `diffusers` library, which frequently causes severe dependency conflicts and breaks other nodes in your ComfyUI environment. 
+> 
+> **This repository is a completely self-contained alternative designed specifically for the ComfyUI ecosystem:**
+> * **🚫 Zero Dependency Hell:** Completely rewritten on ComfyUI's native `torch` and attention stacks. **No `diffusers` installation required.**
+> * **⚡ Optimized Performance:** Deeply integrated with ComfyUI's memory manager for safer VRAM usage, featuring seamless 1024px tiling and optional `torch.compile` acceleration.
+> * **🛠️ Better UX:** Auto-downloads models on first run and supports easy installation via ComfyUI Manager.
+
+
 ## Features
 
 - **x2 and x4 upscaling** - Any `IMAGE` in, any size; batches are upscaled image by image
