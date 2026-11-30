@@ -5,6 +5,9 @@ One-step x2 and x4 image super-resolution for ComfyUI, powered by [Kandinsky Ima
 [![Kandinsky Lab](https://img.shields.io/badge/Kandinsky%20Lab-GitHub-blue?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kandinskylab/kandinsky-image-sr)
 [![Weights](https://img.shields.io/badge/ImageSR%202.0-HuggingFace-yellow?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)
 
+
+<img width="1729" height="966" alt="image" src="https://github.com/user-attachments/assets/d541099c-a030-4967-834e-18dd90f90162" />
+
 ## Features
 
 - **x2 and x4 upscaling** - Any `IMAGE` in, any size; batches are upscaled image by image
@@ -44,9 +47,7 @@ On first execution, **Element_KandinskySR Model Loader** downloads the two weigh
 | `transformer/diffusion_pytorch_model.safetensors` | 7.9 GB |
 | `vae/diffusion_pytorch_model.safetensors` | 160 MB |
 
-That is all you need. The transformer architecture config is bundled with the extension (`modules/transformer_config.json`) and ComfyUI derives the VAE config from its state dict. Other files in the model bundle (`transformer/config.json`, `model_index.json`, `vae/config.json`, README, `assets/`, ...) are not read and can be deleted.
-
-Disable `download_if_missing` to require files you placed there yourself. The folder can also be set with a `kandinsky_sr:` entry in `extra_model_paths.yaml`.
+Disable `download_if_missing` to require files you placed there yourself.
 
 ## Settings
 
@@ -76,11 +77,6 @@ Measured on an RTX PRO 6000 Blackwell Max-Q (bf16, `torch_compile` on, model loa
 
 - About 0.2 s of transformer time per tile, plus 0.25 s of VAE encode and decode. Without `torch_compile` the transformer takes about 0.28 s per tile.
 - Peak VRAM is about 11 GB at `tile_batch_size` 1 (7.9 GB of weights). Each extra tile in a batch adds about 2.5 GB.
-
-## Requirements
-
-- NVIDIA GPU with bf16 support (RTX 30 series or newer), 16 GB VRAM recommended
-- Python 3.10+
 
 ## Credits
 
