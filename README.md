@@ -48,12 +48,6 @@ That is all you need. The transformer architecture config is bundled with the ex
 
 Disable `download_if_missing` to require files you placed there yourself. The folder can also be set with a `kandinsky_sr:` entry in `extra_model_paths.yaml`.
 
-## Quick Start
-
-1. Load the example workflow [`examples/kandinsky_sr_upscale.json`](examples/kandinsky_sr_upscale.json).
-2. Pick an image in **Load Image** and choose `upscale_factor` 4 or 2.
-3. Queue.
-
 ## Settings
 
 - `upscale_factor`: 4 or 2. The model was trained for both.
