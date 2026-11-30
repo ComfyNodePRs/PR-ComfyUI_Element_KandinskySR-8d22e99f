@@ -1,0 +1,22 @@
+[project]
+name = "ComfyUI_Element_KandinskySR"
+description = "Kandinsky ImageSR 2.0 one-step x2/x4 image super-resolution for ComfyUI, with automatic model download"
+version = "1.0.0"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+    "huggingface_hub",
+    "safetensors>=0.4",
+]
+
+[project.urls]
+Repository = "https://github.com/supElement/ComfyUI_Element_KandinskySR"
+Documentation = "https://github.com/supElement/ComfyUI_Element_KandinskySR/wiki"
+"Bug Tracker" = "https://github.com/supElement/ComfyUI_Element_KandinskySR/issues"
+
+[tool.comfy]
+PublisherId = "sup-element"
+DisplayName = "ComfyUI_Element_KandinskySR"
+Icon = ""
+includes = [] 
+# "requires-comfyui" = ">=0.41.0"
