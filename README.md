@@ -38,16 +38,29 @@ pip install -r requirements.txt
 
 Or search for `ComfyUI_Element_KandinskySR` in ComfyUI Manager.
 
-## Models
+## Model Files & Directory Structure
 
-On first execution, **Element_KandinskySR Model Loader** downloads the two weight files of [`kandinskylab/Kandinsky-ImageSR-2.0`](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) into `ComfyUI/models/kandinsky_sr/Kandinsky-ImageSR-2.0`:
+On first execution, the **Element_KandinskySR Model Loader** will automatically download the two required weight files from [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0).
 
-| File | Size |
-|------|------|
-| `transformer/diffusion_pytorch_model.safetensors` | 7.9 GB |
-| `vae/diffusion_pytorch_model.safetensors` | 160 MB |
+If you prefer to manage your models manually, please ensure the files are placed in the exact directory structure shown below:
 
-Disable `download_if_missing` to require files you placed there yourself.
+```text
+📂 ComfyUI/
+└── 📂 models/
+    └── 📂 kandinsky_sr/
+        └── 📂 Kandinsky-ImageSR-2.0/
+            ├── 📂 transformer/
+            │   └── 📄 diffusion_pytorch_model.safetensors (approx. 7.9 GB)
+            └── 📂 vae/
+                └── 📄 diffusion_pytorch_model.safetensors (approx. 160 MB)
+```
+
+**Required Files:**
+*   `.../transformer/diffusion_pytorch_model.safetensors` (7.9 GB)
+*   `.../vae/diffusion_pytorch_model.safetensors` (160 MB)
+
+> **Note for Manual Installation:**
+> If you have already placed the files manually, please set the `download_if_missing` option in the **Element_KandinskySR Model Loader** node to **`False`** (uncheck it) to prevent the node from trying to re-download them.
 
 ## Settings
 
