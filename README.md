@@ -15,11 +15,9 @@
 <img width="1729" height="966" alt="image" src="https://github.com/user-attachments/assets/d541099c-a030-4967-834e-18dd90f90162" />
 
 > [!IMPORTANT]  
-> **为什么新建一个仓库，而不是使用官方的 ComfyUI 扩展？**  
-> 虽然官方提供了 [Kandinsky ComfyUI 节点](https://github.com/kandinskylab/kandinsky-image-sr/tree/main/comfyui)，但它需要安装 `diffusers` 库，这经常会导致严重的依赖冲突，并破坏你 ComfyUI 环境中的其他节点。
+> 虽然官方提供了 [Kandinsky ComfyUI 节点](https://github.com/kandinskylab/kandinsky-image-sr/tree/main/comfyui)，但它需要安装 `diffusers` 库，这经常会导致严重的依赖冲突，并破坏你 ComfyUI 环境中的其他节点。本仓库是独立的替代方案。
 > 
-> **本仓库是一个专为 ComfyUI 生态系统设计、完全独立的替代方案：**
-> * **🚫 告别依赖地狱**：完全基于 ComfyUI 原生的 `torch` 和 attention 栈重写。**无需安装 `diffusers`。**
+> * **🚫 告别强依赖**：完全基于 ComfyUI 原生的 `torch` 和 attention 栈重写。**无需安装 `diffusers`。**
 > * **⚡ 性能优化**：深度集成 ComfyUI 内存管理器，显存控制更安全；内置 1024px 无缝平铺，支持可选的 `torch.compile` 加速。
 > * **🛠️ 更好的体验**：首次运行自动下载模型，支持通过 ComfyUI Manager 轻松安装。
 
